@@ -5,7 +5,7 @@ An AI-powered Streamlit web application that predicts diabetes risk using a Supp
 ---
 
 ## 🌐 Live App  
-👉 **[Streamlit App Link](https://diabetes-classification-web-app.streamlit.app/)**
+👉 **[Streamlit App Link](https://diabetes-classification-web-app.streamlit.app)**
 
 ---
 
